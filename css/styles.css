@@ -1,0 +1,84 @@
+:root {
+  --pink-primary: #d66885;
+  --pink-hover: #b84d69;
+  --pink-soft-bg: #fdf4f6;
+  --pink-tint: #f4dce2;
+  --text-charcoal: #2b2628;
+}
+
+body {
+  color: var(--text-charcoal);
+  background-color: #ffffff;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Override Bootstrap Primary Buttons & Accents */
+.btn-primary {
+  background-color: var(--pink-primary);
+  border-color: var(--pink-primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--pink-hover);
+  border-color: var(--pink-hover);
+}
+
+.btn-outline-primary {
+  color: var(--pink-primary);
+  border-color: var(--pink-primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--pink-primary);
+  border-color: var(--pink-primary);
+  color: #ffffff;
+}
+
+/* Override Bootstrap Text & Background Utilities */
+.text-primary {
+  color: var(--pink-hover) !important;
+}
+
+.bg-primary {
+  background-color: var(--pink-primary) !important;
+}
+
+.bg-light {
+  background-color: var(--pink-soft-bg) !important;
+}
+
+/* Navbar & Active Scrollspy Styling */
+.navbar-brand {
+  color: var(--pink-hover) !important;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--pink-primary) !important;
+  font-weight: 600;
+}
+
+/* Polished Cards & Tables */
+.card {
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+.table-dark {
+  --bs-table-bg: var(--pink-hover);
+  --bs-table-border-color: var(--pink-primary);
+}
+
+/* Soft Pink Skill Badges */
+.badge.bg-dark {
+  background-color: var(--pink-tint) !important;
+  color: var(--text-charcoal) !important;
+  border: 1px solid #e8c2cc;
+  font-weight: 500;
+}
